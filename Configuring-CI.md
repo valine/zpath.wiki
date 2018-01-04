@@ -3,6 +3,9 @@ Current setup
 # Things to install on Linux host:
 
 * Jenkins 
+Install CMake plugin 
+Install Github integration plugin
+
 * Virtualbox
 * Cmake
 
