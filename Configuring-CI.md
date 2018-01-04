@@ -49,7 +49,7 @@ Query: Reenter:
 /bin/mkpasswd -l –u lukas >> /etc/passwd 
 ***
 
-## Turn off windows fire wall
+## Turn off windows firewall
 
 * Install visual studio 2017
 * Install git 
